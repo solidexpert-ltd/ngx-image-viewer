@@ -1,12 +1,12 @@
 {
   "name": "@solidexpert/ngx-image-viewer",
   "version": "22.0.0",
-  "description": "Angular image and PDF viewer. Maintained by solidexpert-ltd. Fork of ng2-image-viewer by Breno Prata.",
+  "description": "Angular 22 image and PDF viewer component with zoom, pan, rotate, and fullscreen controls.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/solidexpert-ltd/ngx-image-viewer.git"
   },
-  "homepage": "https://github.com/solidexpert-ltd/ngx-image-viewer",
+  "homepage": "https://docs.solid.expert/library/ngx-image-viewer",
   "bugs": {
     "url": "https://github.com/solidexpert-ltd/ngx-image-viewer/issues"
   },

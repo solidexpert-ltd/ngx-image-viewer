@@ -1,3 +1,9 @@
+<!-- solidexpert-ecosystem-start -->
+[![npm version](https://img.shields.io/npm/v/%40solidexpert%2Fngx-image-viewer?color=cb3837&label=npm)](https://www.npmjs.com/package/@solidexpert/ngx-image-viewer) [![Docs](https://img.shields.io/badge/docs-docs.solid.expert-3f78e0)](https://docs.solid.expert/library/ngx-image-viewer) [![Maintained by Solidexpert](https://img.shields.io/badge/maintained%20by-solid.expert-1f2937)](https://solid.expert)
+
+> **Documentation:** [https://docs.solid.expert/library/ngx-image-viewer](https://docs.solid.expert/library/ngx-image-viewer) · **npm:** [`@solidexpert/ngx-image-viewer`](https://www.npmjs.com/package/@solidexpert/ngx-image-viewer) · **GitHub:** [solidexpert-ltd/ngx-image-viewer](https://github.com/solidexpert-ltd/ngx-image-viewer) · **Website:** [solid.expert](https://solid.expert)
+<!-- solidexpert-ecosystem-end -->
+
 ## @solidexpert/ngx-image-viewer
 
 This package is now maintained by [solidexpert-ltd](https://github.com/solidexpert-ltd/ngx-image-viewer).
